@@ -19,8 +19,8 @@ def parse_args() -> argparse.Namespace:
     default_output = (
         repo_root
         / "src"
-        / "welding_robot_description"
-        / "weldingrobot"
+        / "welding_robot_scene"
+        / "workpieces"
         / "t_joint_fillet.usd"
     )
 
