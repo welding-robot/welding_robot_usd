@@ -29,7 +29,11 @@ isaacsim welding usd files
 ### 5. 创建workpiece
 - 运行create_T_workpiece.py生成usd文件
 ```
-/isaac-sim/python.sh test/create_T_workpiece.py
+/isaac-sim/python.sh ./test/create_T_workpiece.py --headless
 ```
 
 ### 6. 仿真测试
+- 运行simu.py，启动仿真
+```
+/isaac-sim/python.sh ./test/simu.py --usd usd_full_path
+```
