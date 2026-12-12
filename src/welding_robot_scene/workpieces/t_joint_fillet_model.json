@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_frame": {
+    "usd_prim": "/World/TJoint",
+    "handedness": "right",
+    "up_axis": "Z",
+    "units": "m",
+    "origin": "center of base-plate footprint at its bottom face"
+  },
+  "pose_mesh": {
+    "contains_weld_bead": false,
+    "components": [
+      {
+        "id": "BasePlate",
+        "center_m": [
+          0.0,
+          0.0,
+          0.005
+        ],
+        "size_m": [
+          0.3,
+          0.2,
+          0.01
+        ],
+        "bounds_min_m": [
+          -0.15,
+          -0.1,
+          0.0
+        ],
+        "bounds_max_m": [
+          0.15,
+          0.1,
+          0.01
+        ]
+      },
+      {
+        "id": "VerticalPlate",
+        "center_m": [
+          0.0,
+          0.0,
+          0.060000000000000005
+        ],
+        "size_m": [
+          0.3,
+          0.01,
+          0.1
+        ],
+        "bounds_min_m": [
+          -0.15,
+          -0.005,
+          0.010000000000000002
+        ],
+        "bounds_max_m": [
+          0.15,
+          0.005,
+          0.11000000000000001
+        ]
+      }
+    ],
+    "sample_cloud_spacing_m": 0.005
+  },
+  "weld_path": {
+    "sample_spacing_m": 0.005,
+    "normal_convention": "surface normals point outward from each plate",
+    "seams": [
+      {
+        "seam_id": "PositiveY",
+        "surface_a_id": "BasePlate.Top",
+        "surface_a_normal_outward": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "surface_b_id": "VerticalPlate.PositiveY",
+        "surface_b_normal_outward": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "csv_frame": "/World/TJoint"
+      },
+      {
+        "seam_id": "NegativeY",
+        "surface_a_id": "BasePlate.Top",
+        "surface_a_normal_outward": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "surface_b_id": "VerticalPlate.NegativeY",
+        "surface_b_normal_outward": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "csv_frame": "/World/TJoint"
+      }
+    ]
+  }
+}

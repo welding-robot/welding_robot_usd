@@ -26,6 +26,11 @@ isaacsim welding usd files
 ![设置仿真时间1](./pic/clock_set1.png)
 ![设置仿真时间2](./pic/clock_set2.png)
 
+### 5. 设置curve不可见
+- 防止rgb图像中看见原本不应该存在的curve: **visual->Visibility->invisible**
+![设置可见性](./pic/curve_set_invisible.png)
+
+
 ### 5. 创建workpiece
 - 运行create_T_workpiece.py生成usd文件
 ```
@@ -36,4 +41,10 @@ isaacsim welding usd files
 - 运行simu.py，启动仿真
 ```
 /isaac-sim/python.sh ./test/simu.py --usd usd_full_path
+```
+
+### 6. 可视化工件和焊缝信息
+- isaacsim容器中缺少open3d，所以需要在新的环境中创建一个python环境，安装open3d，运行指令:
+```
+python visualize_weld_assets.py obj_file_path csv_file_path
 ```
